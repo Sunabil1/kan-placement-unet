@@ -1,0 +1,13 @@
+{
+  "parent_sha256": "87415207532038be5057bea5b23412188380e4ab20cfdec409bfc0d971749c58",
+  "dataset": "CVC",
+  "architectures": [
+    "ColonFormer"
+  ],
+  "partitions": [
+    "I"
+  ],
+  "preprocessing": null,
+  "overrides": {},
+  "comparison": "full_architecture_standardized_final_logit_loss_random_initialization"
+}

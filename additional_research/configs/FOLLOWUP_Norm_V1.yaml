@@ -1,0 +1,15 @@
+{
+  "parent_sha256": "87415207532038be5057bea5b23412188380e4ab20cfdec409bfc0d971749c58",
+  "dataset": "CVC",
+  "architectures": [
+    "NoKAN",
+    "EncoderKAN"
+  ],
+  "partitions": [
+    "I"
+  ],
+  "preprocessing": null,
+  "overrides": {
+    "normalization": "GroupNorm"
+  }
+}

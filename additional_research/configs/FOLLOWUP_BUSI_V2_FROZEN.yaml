@@ -1,0 +1,17 @@
+{
+  "parent_sha256": "87415207532038be5057bea5b23412188380e4ab20cfdec409bfc0d971749c58",
+  "dataset": "BUSI_V2",
+  "architectures": [
+    "NoKAN",
+    "EncoderKAN",
+    "BottleneckKAN",
+    "SpatialMatchedMLP"
+  ],
+  "partitions": [
+    "I"
+  ],
+  "preprocessing": null,
+  "overrides": {
+    "epochs": 400
+  }
+}

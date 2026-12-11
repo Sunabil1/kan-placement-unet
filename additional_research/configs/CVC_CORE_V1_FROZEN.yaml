@@ -1,0 +1,34 @@
+status: frozen
+seeds: [2981, 1187, 6147]
+architectures: [NoKAN, EncoderKAN, BottleneckKAN, SpatialMatchedMLP]
+partitions:
+  I: M1_CVC_FROZEN_SPLIT.csv
+  II: cvc_split_20261129.csv
+  III: cvc_split_20261130.csv
+input_resolution: [512, 512]
+epochs: 200
+physical_batch_size: 2
+gradient_accumulation_steps: 4
+optimizer: Adam
+learning_rate: 0.001
+minimum_learning_rate: 0.00001
+weight_decay: 0.0001
+checkpoint_selection: validation_mean_per_image_iou
+threshold: 0.5
+normalization: BatchNorm
+effective_batch_size: 8
+precision: FP32
+scheduler: cosine
+inference_batch_size: 1
+loss:
+  binary_cross_entropy_weight: 0.5
+  soft_dice_weight: 1.0
+  smoothing: 0.00001
+spline:
+  grid_intervals: 5
+  degree: 3
+  adaptive_grid_updates: false
+  standalone_scaling: true
+  base_activation: SiLU
+dropout: 0.0
+drop_path: 0.0

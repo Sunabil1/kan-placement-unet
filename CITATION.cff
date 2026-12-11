@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research software, cite this repository and its upstream sources."
+type: software
+title: "KAN Placement in U-Nets for Medical Image Segmentation"
+authors:
+  - given-names: Muhammad Sunabil
+    family-names: Khawaja
+preferred-citation:
+  type: unpublished
+  title: "Accuracy–Efficiency Trade-offs of Kolmogorov–Arnold Network Placement in U-Nets for Medical Image Segmentation"
+  authors:
+    - given-names: Muhammad Sunabil
+      family-names: Khawaja
+    - given-names: Jin
+      family-names: Qi
+    - given-names: Farah
+      family-names: Naz
+    - given-names: Nishwa
+      family-names: Faheem
